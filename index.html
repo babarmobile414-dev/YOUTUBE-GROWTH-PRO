@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouTube Growth Pro</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  padding: 20px;
+}
+h1 { color: #ff4444; }
+.card {
+  background: #1e293b;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+}
+input, button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box;
+}
+button {
+  background: #ff0000;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+.stat {
+  font-size: 28px;
+  color: #38bdf8;
+  font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>▶ YouTube Growth Pro</h1>
+<p>Your YouTube Channel Growth Dashboard</p>
+
+<div class="card">
+<h3>Channel Analytics</h3>
+<input id="channel" placeholder="Enter YouTube Channel URL">
+<button onclick="analyze()">Analyze Channel</button>
+<p id="result">Enter your channel to get started.</p>
+</div>
+
+<div class="card">
+<h3>Subscribers</h3>
+<div class="stat" id="subs">--</div>
+</div>
+
+<div class="card">
+<h3>Total Views</h3>
+<div class="stat" id="views">--</div>
+</div>
+
+<div class="card">
+<h3>Channel Growth</h3>
+<div class="stat" id="growth">--</div>
+</div>
+
+<div class="card">
+<h3>Video Performance</h3>
+<p>Track your video performance and audience growth.</p>
+</div>
+
+<script>
+function analyze() {
+  let channel = document.getElementById("channel").value.trim();
+
+  if (!channel) {
+    alert("Please enter your YouTube channel URL");
+    return;
+  }
+
+  document.getElementById("result").innerText =
+  "Channel entered: " + channel;
+
+  document.getElementById("subs").innerText = "API Required";
+  document.getElementById("views").innerText = "API Required";
+  document.getElementById("growth").innerText = "API Required";
+}
+</script>
+
+</body>
+</html>
