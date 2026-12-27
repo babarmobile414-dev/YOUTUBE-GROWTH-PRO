@@ -26,8 +26,10 @@ jobs:
           distribution: temurin
           java-version: 17
 
-      - name: Prepare Capacitor
+      - name: Prepare Website
         run: |
+          mkdir -p www
+          cp index.html www/index.html
           npm init -y
           npm install @capacitor/core@6 @capacitor/cli@6 @capacitor/android@6
 
@@ -35,7 +37,7 @@ jobs:
           {
             "appId": "com.babarmobile.youtubegrowthpro",
             "appName": "YouTube Growth Pro",
-            "webDir": ".",
+            "webDir": "www",
             "bundledWebRuntime": false
           }
           EOF
