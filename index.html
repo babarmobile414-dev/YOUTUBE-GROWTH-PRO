@@ -1,43 +1,94 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ur">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>YouTube Growth Pro</title>
 
 <style>
+* {
+  box-sizing: border-box;
+}
 body {
   margin: 0;
+  padding: 18px;
   font-family: Arial, sans-serif;
   background: #0f172a;
   color: white;
-  padding: 20px;
+  text-align: center;
 }
-h1 { color: #ff4444; }
 .card {
   background: #1e293b;
-  padding: 20px;
-  margin: 15px 0;
-  border-radius: 12px;
+  border-radius: 16px;
+  padding: 22px;
+  margin: 18px 0;
 }
-input, button {
+.bismillah {
+  font-size: 25px;
+  color: #ffd700;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+h1 {
+  color: #ff4444;
+}
+h2 {
+  color: #38bdf8;
+}
+button, .linkbtn {
+  display: block;
   width: 100%;
-  padding: 14px;
-  margin-top: 10px;
-  border-radius: 8px;
+  padding: 15px;
+  margin-top: 12px;
   border: none;
-  box-sizing: border-box;
-}
-button {
-  background: #ff0000;
-  color: white;
+  border-radius: 10px;
+  font-size: 17px;
   font-weight: bold;
+  text-decoration: none;
   cursor: pointer;
 }
+.yes {
+  background: #16a34a;
+  color: white;
+}
+.no {
+  background: #dc2626;
+  color: white;
+}
+.whatsapp {
+  background: #25D366;
+  color: white;
+}
+.youtube {
+  background: #ff0000;
+  color: white;
+}
+.blue {
+  background: #2563eb;
+  color: white;
+}
+input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  font-size: 16px;
+  margin-top: 10px;
+}
 .stat {
-  font-size: 28px;
+  font-size: 27px;
+  font-weight: bold;
   color: #38bdf8;
+}
+.arabic {
+  font-size: 23px;
+  line-height: 2;
+  direction: rtl;
+}
+.footer {
+  color: #ffd700;
+  margin: 30px 0;
   font-weight: bold;
 }
 </style>
@@ -45,51 +96,118 @@ button {
 
 <body>
 
-<h1>▶ YouTube Growth Pro</h1>
-<p>Your YouTube Channel Growth Dashboard</p>
-
 <div class="card">
-<h3>Channel Analytics</h3>
-<input id="channel" placeholder="Enter YouTube Channel URL">
-<button onclick="analyze()">Analyze Channel</button>
-<p id="result">Enter your channel to get started.</p>
+  <div class="bismillah">
+    بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+  </div>
+
+  <h1>❤️ YouTube Growth Pro</h1>
+  <p>Your YouTube Channel Growth Dashboard</p>
 </div>
 
 <div class="card">
-<h3>Subscribers</h3>
-<div class="stat" id="subs">--</div>
+  <h2>🕌 آج کا سوال</h2>
+  <p style="font-size:22px; direction:rtl">
+    کیا آج آپ نے درود شریف پڑھا؟
+  </p>
+
+  <button class="yes" onclick="answerYes()">
+    ہاں الحمدللہ ❤️
+  </button>
+
+  <button class="no" onclick="answerNo()">
+    ابھی نہیں پڑھا
+  </button>
+
+  <p id="answer"></p>
 </div>
 
 <div class="card">
-<h3>Total Views</h3>
-<div class="stat" id="views">--</div>
+  <h2>درودِ ابراہیمی ﷺ</h2>
+
+  <p class="arabic">
+اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ،
+كَمَا صَلَّيْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ،
+إِنَّكَ حَمِيدٌ مَجِيدٌ۔
+
+اللَّهُمَّ بَارِكْ عَلَىٰ مُحَمَّدٍ وَعَلَىٰ آلِ مُحَمَّدٍ،
+كَمَا بَارَكْتَ عَلَىٰ إِبْرَاهِيمَ وَعَلَىٰ آلِ إِبْرَاهِيمَ،
+إِنَّكَ حَمِيدٌ مَجِيدٌ۔
+  </p>
 </div>
 
 <div class="card">
-<h3>Channel Growth</h3>
-<div class="stat" id="growth">--</div>
+  <h2>👨‍💻 Developer</h2>
+  <h1 style="color:#ffd700">BABAR NAZEER</h1>
+
+  <a class="linkbtn whatsapp"
+     href="https://wa.me/923056673257"
+     target="_blank">
+     📱 Contact on WhatsApp
+  </a>
+
+  <a class="linkbtn youtube"
+     href="https://youtube.com/@technicalmundda595?si=HQsicYfqoMAbhul2"
+     target="_blank">
+     ▶ Visit My YouTube Channel
+  </a>
 </div>
 
 <div class="card">
-<h3>Video Performance</h3>
-<p>Track your video performance and audience growth.</p>
+  <h2>📊 Channel Analytics</h2>
+
+  <input id="channel"
+  value="https://youtube.com/@technicalmundda595"
+  placeholder="YouTube Channel URL">
+
+  <button class="blue" onclick="analyze()">
+    Analyze Channel
+  </button>
+
+  <p id="result">Your YouTube Growth Dashboard</p>
+</div>
+
+<div class="card">
+  <h2>Subscribers</h2>
+  <div class="stat">API Required</div>
+</div>
+
+<div class="card">
+  <h2>Total Views</h2>
+  <div class="stat">API Required</div>
+</div>
+
+<div class="card">
+  <h2>Channel Growth</h2>
+  <div class="stat">API Required</div>
+</div>
+
+<div class="footer">
+  Developed by BABAR NAZEER ❤️
 </div>
 
 <script>
+function answerYes() {
+  document.getElementById("answer").innerText =
+  "ماشاءاللہ ❤️ اللہ تعالیٰ قبول فرمائے۔";
+}
+
+function answerNo() {
+  document.getElementById("answer").innerText =
+  "ابھی درود شریف پڑھ لیں ﷺ اللہ تعالیٰ اجر عطا فرمائے۔";
+}
+
 function analyze() {
   let channel = document.getElementById("channel").value.trim();
 
   if (!channel) {
-    alert("Please enter your YouTube channel URL");
+    alert("Please enter YouTube channel URL");
     return;
   }
 
   document.getElementById("result").innerText =
-  "Channel entered: " + channel;
-
-  document.getElementById("subs").innerText = "API Required";
-  document.getElementById("views").innerText = "API Required";
-  document.getElementById("growth").innerText = "API Required";
+  "Channel: " + channel +
+  " | Real Analytics API connection required.";
 }
 </script>
 
